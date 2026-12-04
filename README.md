@@ -1,4 +1,4 @@
-# Semantic Memory
+# symantic_memory [semantic memory]
 
 A local, persistent semantic memory system for a chat assistant, written in Python. It remembers what you tell it, finds relevant memories by meaning rather than keywords, and keeps them across restarts. Everything runs on your own machine.
 
