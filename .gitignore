@@ -1,4 +1,4 @@
 venv/
 __pycache__/
-test.db
+*.db
 test.py
